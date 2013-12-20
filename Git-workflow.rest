@@ -1,4 +1,10 @@
-At begining, configure remote repos::
+Install hub (allow to do pull request directly on github from the command line), see README.md there::
+    
+    https://github.com/github/hub
+
+Note: it's safer not to alias hub as git
+
+Configure remote repos::
 
   git remote -v # show all remote repo
   git remote add origin https://github.com/pyhrf/pyhrf.git #official repo
@@ -27,7 +33,9 @@ May be needed to interact with another contributor::
 | -> push to your fork of pyhrf on your       |                                    |
 | github                                      |                                    |
 +---------------------------------------------+------------------------------------+
-| To ask for feedback and for merge on master | do a pull-request on Github        |
+| To ask for feedback and for merge on master |                                    |
+|  -> do a pull-request on Github             | hub pull-request -m "PR"           |
+|                                             |  -b pyhrf:master -h user:new-dev   |
 +---------------------------------------------+------------------------------------+
 | Once pull request is done                   |                                    |
 | -> switch to master branch                  | git checkout master                |
@@ -37,8 +45,6 @@ May be needed to interact with another contributor::
 | -> locally                                  | git branch -d new-dev              |
 | -> on github                                | git push upstream --delete new-dev |
 +---------------------------------------------+------------------------------------+
-
-
 
 Sketch of the workflow::
 
