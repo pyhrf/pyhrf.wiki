@@ -2,7 +2,7 @@ At begining, configure remote repos::
 
   git remote -v # show all remote repo
   git remote add origin https://github.com/pyhrf/pyhrf.git #official repo
-  git remote add upstream https://github.com/user/pyhrf.git #my fork of repo
+  git remote add upstream https://github.com/myuser/pyhrf.git #my fork of repo
 
 May be needed to interact with another contributor::
 
