@@ -30,7 +30,7 @@ May be needed to interact with another contributor::
 | To ask for feedback and for merge on master | do a pull-request on Github        |
 +---------------------------------------------+------------------------------------+
 | Once pull request is done                   |                                    |
-| -> switch to master branch                  | git branch master                  |
+| -> switch to master branch                  | git checkout master                |
 | -> update master from official repo         | git pull origin master             |
 +---------------------------------------------+------------------------------------+
 | Close the dev of the new feature            | git branch -d new-dev              |
