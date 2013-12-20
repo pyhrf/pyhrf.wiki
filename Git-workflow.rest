@@ -41,7 +41,7 @@ May be needed to interact with another contributor::
 Sketch of the workflow::
 
   ## official repo on Github ##                  ## fork on user account ##
-      pyhrf/pyhrf my-branch     /_____PR______        __  user/pyhrf my-branch
+      pyhrf/pyhrf masert        /_____PR______        __  user/pyhrf my-branch
                                 \                      /\
               \                                       /
                \                                     /
