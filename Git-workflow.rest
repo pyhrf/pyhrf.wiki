@@ -31,7 +31,7 @@ May be needed to interact with another contributor::
 +---------------------------------------------+------------------------------------+
 | Once pull request is done                   |                                    |
 | -> switch to master branch                  | git checkout master                |
-| -> update master from official repo         | git pull origin master             |
+| -> update master from official repo         | git pull origin                    |
 +---------------------------------------------+------------------------------------+
 | Close the dev of the new feature            |                                    |
 |-> locally                                   | git branch -d new-dev              |
