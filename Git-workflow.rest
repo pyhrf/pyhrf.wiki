@@ -34,8 +34,8 @@ May be needed to interact with another contributor::
 | -> update master from official repo         | git pull origin                    |
 +---------------------------------------------+------------------------------------+
 | Close the dev of the new feature            |                                    |
-|-> locally                                   | git branch -d new-dev              |
-|-> on github                                 | git push upstream --delete new-dev |
+| -> locally                                  | git branch -d new-dev              |
+| -> on github                                | git push upstream --delete new-dev |
 +---------------------------------------------+------------------------------------+
 
 
