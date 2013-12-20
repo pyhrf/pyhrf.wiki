@@ -41,7 +41,7 @@ May be needed to interact with another contributor::
 Sketch of the workflow::
 
   ## official repo on Github ##                  ## fork on user account ##
-      pyhrf/pyhrf               /_____PR______        __  user/pyhrf
+      pyhrf/pyhrf my-branch     /_____PR______        __  user/pyhrf my-branch
                                 \                      /\
               \                                       /
                \                                     /
@@ -49,4 +49,4 @@ Sketch of the workflow::
    git pull origin master                git push upstream my-branch
                   \                               /
                   _\|   ## local repo  ##        /
-                    origin               upstream
+               origin master               upstream my-branch
