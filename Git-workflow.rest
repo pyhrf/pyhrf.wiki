@@ -1,0 +1,51 @@
+At begining, configure remote repos::
+
+  git remote -v # show all remote repo
+  git remote add origin https://github.com/pyhrf/pyhrf.git #official repo
+  git remote add upstream https://github.com/user/pyhrf.git #my fork of repo
+
+May be needed to interact with another contributor::
+
+  git remote add otheruser https://github.com/myfriend/pyhrf.git #my friend's fork
+
++----------------------------------------------------------------------------------+
+|                          Normal Workflow for a new feature                       |
++=============================================+====================================+
+| Start a new feature                         |                                    |
+| -> create a new descriptively-named branch  | git checkout -b new-dev            |
++---------------------------------------------+------------------------------------+
+| Write doc, tests, implement                 |                                    |
+| -> Declare files to be commited             | git add new_dev.rst test_new_dev.py|
+|                                             | new_dev.py                         |
++---------------------------------------------+------------------------------------+
+| When a sub-stuff seems completed            |                                    |
+| -> commit locally                           | git commit -m 'my stuff started'   |
++---------------------------------------------+------------------------------------+
+| Loop while continueing to work              | git add ... ; git commit -m '...'  |
++---------------------------------------------+------------------------------------+
+| When the feature is ready to publish        | git push upstream new-dev          |
+| -> push to your fork of pyhrf on your       |                                    |
+| github                                      |                                    |
++---------------------------------------------+------------------------------------+
+| To ask for feedback and for merge on master | do a pull-request on Github        |
++---------------------------------------------+------------------------------------+
+| Once pull request is done                   |                                    |
+| -> update master from official repo         | git pull origin master             |
++---------------------------------------------+------------------------------------+
+| Close the dev of the new feature            | git branch -d new-dev              |
++---------------------------------------------+------------------------------------+
+
+
+
+Sketch of the workflow::
+
+  ## official repo on Github ##                  ## fork on user account ##
+      pyhrf/pyhrf               /_____PR______        __  user/pyhrf
+                                \                      /\
+              \                                       /
+               \                                     /
+                \                                   /
+   git pull origin master                git push upstream my-branch
+                  \                               /
+                  _\|   ## local repo  ##        /
+                    origin               upstream
