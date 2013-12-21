@@ -22,47 +22,50 @@ May be needed to interact with another contributor::
 To locally checkout pull requests (PRs)
 ---------------------------------
 
-in the file `pyhrf/.git/config`:
+in the file `pyhrf/.git/config` :
 to the section `origin`, add the line `fetch = +refs/pull/*/head:refs/remotes/origin/pr/*`
 
 Normal Workflow
 ***************
-+=============================================+====================================+
-| Start a new feature                         |                                    |
-| -> create a new descriptively-named branch  | git checkout -b new-dev            |
-+---------------------------------------------+------------------------------------+
-| Write doc, tests, implement                 |                                    |
-| -> Declare files to be commited             | git add new_dev.rst test_new_dev.py|
-|                                             | new_dev.py                         |
-+---------------------------------------------+------------------------------------+
-| When a sub-stuff seems completed            |                                    |
-| -> commit locally                           | git commit -m 'my stuff started'   |
-+---------------------------------------------+------------------------------------+
-| Loop while continueing to work              | git add ... ; git commit -m '...'  |
-+---------------------------------------------+------------------------------------+
-| When the feature is ready to publish        | git push upstream new-dev          |
-| -> push to your fork of pyhrf on your       |                                    |
-| github                                      |                                    |
-+---------------------------------------------+------------------------------------+
-| To ask for feedback and for merge on master |                                    |
-|  -> do a pull-request on Github             | hub pull-request -m "PR"           |
-|                                             |  -b pyhrf:master -h user:new-dev   |
-+---------------------------------------------+------------------------------------+
-| Someone else review your PR                 |                                    |
-|  -> *they* have to checkout the PR          | git fetch origin                   |
-|                                             | git checkout pr/<PR_ID>            |
-+---------------------------------------------+------------------------------------+
-| See comments on the PR on github            |                                    |
-| Wait for close or approval                  |                                    |
-+---------------------------------------------+------------------------------------+
-| Once PR is treated, if merge occured        |                                    |
-| -> switch to master branch                  | git checkout master                |
-| -> update master from official repo         | git pull origin                    |
-+---------------------------------------------+------------------------------------+
-| Close the dev of the new feature            |                                    |
-| -> locally                                  | git branch -d new-dev              |
-| -> on github                                | git push upstream --delete new-dev |
-+---------------------------------------------+------------------------------------+
++---------------------------------------------+-------------------------------------+
+| Start a new feature                         |                                     |
+| -> create a new descriptively-named branch  | git checkout -b new-dev             |
++---------------------------------------------+-------------------------------------+
+| Write doc, tests, implement                 |                                     |
+| -> Declare files to be commited             | git add new_dev.rst test_new_dev.py |
+|                                             | new_dev.py                          |
++---------------------------------------------+-------------------------------------+
+| When a sub-stuff seems completed            |                                     |
+| -> commit locally                           | git commit -m 'my stuff started'    |
++---------------------------------------------+-------------------------------------+
+| Loop while continueing to work              | git add ... ; git commit -m '...'   |
++---------------------------------------------+-------------------------------------+
+| When the feature is ready to publish        | git push upstream new-dev           |
+| -> push to your fork of pyhrf on your       |                                     |
+| github                                      |                                     |
++---------------------------------------------+-------------------------------------+
+| To ask for feedback and for merge on master | hub pull-request -m "PR" -b         |
+| -> do a pull-request on Github              | pyhrf:master -h user:new-dev        |
++---------------------------------------------+-------------------------------------+
+| Someone else review your PR                 | git cmds:                           |
+|                                             |                                     |
+| - *they* have to checkout the PR            | - git fetch origin                  |
+|                                             | - git checkout pr/<PR_ID>           |
++---------------------------------------------+-------------------------------------+
+| See comments on the PR on github            |                                     |
+|                                             |                                     |
+| Wait for close or approval                  |                                     |
++---------------------------------------------+-------------------------------------+
+| Once PR is treated, if merge occured        | git cmds:                           |
+|                                             |                                     |
+| - switch to master branch                   | - git checkout master               |
+| - update master from official repo          | - git pull origin                   |
++---------------------------------------------+-------------------------------------+
+| Close the dev of the new feature            | git cmds:                           |
+|                                             |                                     |
+| - locally                                   | - git branch -d new-dev             |
+| - on github                                 | - git push upstream --delete new-dev|
++---------------------------------------------+-------------------------------------+
 
 Sketch of the workflow::
 
