@@ -1,0 +1,68 @@
+
+Disable / enable an easy_installed module
+=========================================
+
+To test the non-availibity of some dependency, one can disable specific modules with the following commands (see bash code below)::
+
+  $ disable_easy_installed <module_name> # make module not importable
+                                         #-> tag module folder with prefix XXX, comment it in easy_install.pth
+  $ pyhrf_maketests # check that tests are properly skipped
+  $ enable_easy_installed <module_name> # make module importable again
+
+
+Code to put in .bashrc::
+
+ function disable_easy_installed
+ {
+    pyver=`python -c "import distutils.sysconfig as ds; print ds.get_python_version()"`
+    easy_inst_path=$HOMELOCAL/lib/python$pyver/site-packages/                                      
+
+    matched_dir=`ls -d -C1 $easy_inst_path*/ | \egrep -v "DISABLED_.*" | \grep $1`
+    nb_matches=`ls -d -C1 $easy_inst_path*/ | \egrep -v "DISABLED_.*" | \grep $1 | wc -l`
+    if [ $nb_matches -gt 1 ]
+        then
+        echo "Ambiguous query: multiple module dirs for $1:"
+        echo "$matched_dir"
+    elif [ $nb_matches -eq 0 ]
+        then                                           
+        if [ `ls -d -C1 $easy_inst_path*/ | \egrep "DISABLED_$1.*" | wc -l` -gt 0 ]
+            then
+            echo "Found only already DISABLED module dir(s) for $1:"
+            echo "`ls -d -C1 $easy_inst_path*/ | \egrep "DISABLED_$1.*"`"
+        else
+            echo "No module dir found for $1"
+        fi
+    else
+        mv $matched_dir ${easy_inst_path}DISABLED_`echo $matched_dir|rev|cut -d"/" -f1-2|rev`
+        sed -i "s/^[^#].*$1.*/#&/g" $easy_inst_path/easy-install.pth
+    fi
+ }
+
+ function enable_easy_installed
+ {
+    pyver=`python -c "import distutils.sysconfig as ds; print ds.get_python_version()"`
+    easy_inst_path=$HOMELOCAL/lib/python$pyver/site-packages/
+
+    matched_dir=`ls -d -C1 $easy_inst_path*/ | \egrep "DISABLED_$1.*"`
+    nb_matches=`ls -d -C1 $easy_inst_path*/ | \egrep "DISABLED_$1.*" | wc -l`                               
+    if [ $nb_matches -gt 1 ]
+        then
+        echo "Ambiuous query: found multiple module dirs for $1:"
+        echo "$matched_dir"
+    elif [ $nb_matches -eq 0 ]
+        then                                             
+        if [ `ls -d -C1 $easy_inst_path*/ | \egrep "$1.*" | wc -l` -gt 0 ]
+            then
+            echo "Found only already untagged module dir(s) for $1:"
+            echo "`ls -d -C1 $easy_inst_path*/ | \egrep "$1.*"`"
+        else
+            echo "No module dir found for $1"
+        fi
+    else
+        echo "Enable $matched_dir"
+        mv $matched_dir `echo $matched_dir | sed "s/DISABLED_//"`
+        sed -i "s/^#\(.*$1.*\)/\1/g" $easy_inst_path/easy-install.pth
+    fi
+ }
+
+
