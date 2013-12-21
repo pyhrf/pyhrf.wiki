@@ -1,21 +1,32 @@
-Install hub (allow to do pull request directly on github from the command line), see README.md there::
-    
-    https://github.com/github/hub
+Configuration
+*************
+
+Hub
+---
+Install hub (allow to do pull request directly on github from the command line), see README.md `on this page <https://github.com/github/hub>`_
 
 Note: it's safer not to alias hub as git
 
+Remotes
+-------
 Configure remote repos::
 
   git remote -v # show all remote repo
   git remote add origin https://github.com/pyhrf/pyhrf.git #official repo
-  git remote add upstream https://github.com/myuser/pyhrf.git #my fork of repo and then fork via the github interface
+  git remote add upstream https://github.com/myuser/pyhrf.git #my fork of repo (forked on github)
 
 May be needed to interact with another contributor::
 
   git remote add otheruser https://github.com/myfriend/pyhrf.git #my friend's fork
 
-+----------------------------------------------------------------------------------+
-|                          Normal Workflow for a new feature                       |
+To locally checkout pull requests (PRs)
+---------------------------------
+
+in the file `pyhrf/.git/config`:
+to the section `origin`, add the line `fetch = +refs/pull/*/head:refs/remotes/origin/pr/*`
+
+Normal Workflow
+***************
 +=============================================+====================================+
 | Start a new feature                         |                                    |
 | -> create a new descriptively-named branch  | git checkout -b new-dev            |
@@ -37,7 +48,14 @@ May be needed to interact with another contributor::
 |  -> do a pull-request on Github             | hub pull-request -m "PR"           |
 |                                             |  -b pyhrf:master -h user:new-dev   |
 +---------------------------------------------+------------------------------------+
-| Once pull request is done                   |                                    |
+| Someone else review your PR                 |                                    |
+|  -> *they* have to checkout the PR          | git fetch origin                   |
+|                                             | git checkout pr/<PR_ID>            |
++---------------------------------------------+------------------------------------+
+| See comments on the PR on github            |                                    |
+| Wait for close or approval                  |                                    |
++---------------------------------------------+------------------------------------+
+| Once PR is treated, if merge occured        |                                    |
 | -> switch to master branch                  | git checkout master                |
 | -> update master from official repo         | git pull origin                    |
 +---------------------------------------------+------------------------------------+
@@ -49,14 +67,14 @@ May be needed to interact with another contributor::
 Sketch of the workflow::
 
   ## official repo on Github ##                  ## fork on user account ##
-      pyhrf/pyhrf master        /_____PR______        __  user/pyhrf my-branch
+      pyhrf:pyhrf/master        /_____PR______        __  user:pyhrf/my-branch
                                 \                      /\
               \                                       /
                \                                     /
                 \                                   /
-   git pull origin master                git push upstream my-branch
+        git pull origin                 git push upstream my-branch
                   \                               /
                   _\|   ## local repo  ##        /
-               origin master               upstream my-branch
+               origin/master            upstream/my-branch
 
 
