@@ -20,7 +20,7 @@ May be needed to interact with another contributor::
   git remote add otheruser https://github.com/myfriend/pyhrf.git #my friend's fork
 
 To locally checkout pull requests (PRs)
----------------------------------
+---------------------------------------
 
 in the file `pyhrf/.git/config` :
 to the section `origin`, add the line `fetch = +refs/pull/*/head:refs/remotes/origin/pr/*`
@@ -79,5 +79,13 @@ Sketch of the workflow::
                   \                               /
                   _\|   ## local repo  ##        /
                origin/master            upstream/my-branch
+
+
+Misc useful commands
+********************
+
+* Show a nice history log::
+
+    git log --oneline --decorate --color --graph 
 
 
