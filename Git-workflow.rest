@@ -86,6 +86,8 @@ Misc useful commands
 
 * Show a nice history log::
 
-    git log --oneline --decorate --color --graph 
+    git log --oneline --decorate --color --graph
+
+ 
 
 
