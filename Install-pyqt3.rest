@@ -1,0 +1,47 @@
+To enable pyhrf_view_qt3, pyqt3 must be installed but it is now deprecated. So one have to install it manually.
+
+Install Qt3
+-------------
+
+Grab the sources of qt3 [ here]( https://download.qt-project.org/archive/qt/3/)
+Untar it, go to directory and then follow instructions in INSTALL file.
+Note: make sure to add new environment variables *before* launching configure.
+Eg, in .bashrc::
+
+    export QTDIR=~/.local
+    export PATH=$QTDIR/bin:$PATH
+    export MANPATH=$QTDIR/doc/man:$MANPATH
+    export LD_LIBRARY_PATH=$QTDIR/lib:$LD_LIBRARY_PATH
+
+Install pyqt3 (python bindings to qt3)
+----------------------------------------
+
+Grab the sources of python-qt3 specific to your ubuntu distribution, eg for ubuntu saucy (13.10)::
+
+    bzr branch https://code.launchpad.net/ubuntu/saucy/+source/python-qt3
+
+Go to directory.
+
+First fix some sip configuration:
+
+  - in sip/qt/qlayout.sip, locate the specification of class QLayout and change the lines::
+
+      void setGeometry(const QRect &) = 0;
+      QLayoutIterator iterator() = 0;
+
+    to::
+
+      virtual void setGeometry(const QRect &) = 0;
+      virtual QLayoutIterator iterator() = 0;
+
+  - in sip/qtnetwork/qftp.sip, locate the specification of class QNetworkProtocol and add at the end::
+
+      private:
+          virtual bool checkConnection(QNetworkOperation *);
+
+
+
+
+
+
+
