@@ -5,4 +5,4 @@ Development
 - [unit testing](https://github.com/pyhrf/pyhrf/wiki/Unit-testing)
 
 Installation
-- [install pyqt3 on recent linux](https://github.com/pyhrf/pyhrf/wiki/Install-pyqt3)
+- [install pyqt3 on recent ubuntu distribution](https://github.com/pyhrf/pyhrf/wiki/Install-pyqt3-on-recent-ubuntu-distrib)
