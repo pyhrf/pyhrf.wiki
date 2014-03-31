@@ -39,6 +39,7 @@ First fix some sip configuration:
       private:
           virtual bool checkConnection(QNetworkOperation *);
 
+You can then follow the instructions in the INSTALLATION file
 
 
 
