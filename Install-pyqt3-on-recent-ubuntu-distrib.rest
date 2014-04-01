@@ -6,12 +6,18 @@ Install Qt3
 Grab the sources of qt3 [ here]( https://download.qt-project.org/archive/qt/3/)
 Untar it, go to directory and then follow instructions in INSTALL file.
 Note: make sure to add new environment variables *before* launching configure.
-Eg, in .bashrc::
+Eg, if we want to install in ~/.local, we should have in .bashrc::
 
     export QTDIR=~/.local
     export PATH=$QTDIR/bin:$PATH
     export MANPATH=$QTDIR/doc/man:$MANPATH
     export LD_LIBRARY_PATH=$QTDIR/lib:$LD_LIBRARY_PATH
+
+Then to install everything in ~/.local, we should use the following commands::
+
+    ./configure -prefix ~/.local
+    make
+    make install
 
 Install pyqt3 (python bindings to qt3)
 ----------------------------------------
