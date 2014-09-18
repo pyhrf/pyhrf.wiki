@@ -39,6 +39,10 @@ Normal Workflow
 | -> commit locally                           | git commit -m 'my stuff started'    |
 +---------------------------------------------+-------------------------------------+
 | Loop while continueing to work              | git add ... ; git commit -m '...'   |
+|                                             |                                     |
+| If you fix a bug specify it in your         |                                     |
+| `commit message <https://github.com/pyhrf   |                                     |
+| /pyhrf/wiki/Issues>`_                       |                                     |
 +---------------------------------------------+-------------------------------------+
 | When the feature is ready to publish        | git push upstream new-dev           |
 | -> push to your fork of pyhrf on your       |                                     |
