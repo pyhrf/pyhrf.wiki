@@ -42,7 +42,7 @@ Normal Workflow
 |                                             |                                     |
 | If you fix a bug specify it in your         |                                     |
 | `commit message <https://github.com/pyhrf   |                                     |
-| /pyhrf/wiki/Issues>`_                       |                                     |
+| /pyhrf/wiki/Issues#closing-a-bug>`_         |                                     |
 +---------------------------------------------+-------------------------------------+
 | When the feature is ready to publish        | git push upstream new-dev           |
 | -> push to your fork of pyhrf on your       |                                     |
