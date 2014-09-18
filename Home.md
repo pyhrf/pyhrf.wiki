@@ -3,6 +3,7 @@ Welcome to the pyhrf wiki!
 Development
 - [git workflow](https://github.com/pyhrf/pyhrf/wiki/Git-workflow)
 - [unit testing](https://github.com/pyhrf/pyhrf/wiki/Unit-testing)
+- [Issues](https://github.com/pyhrf/pyhrf/wiki/Issues)
 
 Installation
 - [install pyqt3 on recent ubuntu distribution](https://github.com/pyhrf/pyhrf/wiki/Install-pyqt3-on-recent-ubuntu-distrib)
