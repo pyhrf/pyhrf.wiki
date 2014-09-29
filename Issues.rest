@@ -36,11 +36,11 @@ Try as much as possible to sort issues by labelling them.
 Working on a ticket
 -------------------
 
-- Mark yourself assigned to this bug
+- Mark yourself assigned to this ticket
 - If possible add milestone
 
-Closing a bug
--------------
+Closing a ticket
+----------------
 
-- When you consider the bug resolve you can mark it closed. If you close it `using a commit <https://help.github.com/articles/closing-issues-via-commit-messages>`_  it will be automatically linked, otherwise please `link a commit <https://help.github.com/articles/writing-on-github#references>`_ in closing comment.
+- When you consider the job done you can mark it closed. If you close it `using a commit <https://help.github.com/articles/closing-issues-via-commit-messages>`_  it will be automatically linked, otherwise please `link a commit <https://help.github.com/articles/writing-on-github#references>`_ in closing comment.
 
