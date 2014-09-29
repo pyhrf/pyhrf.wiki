@@ -3,27 +3,29 @@ Working with tickets
 
 GitHub uses the term Issue, we are refering to tickets.
 
-Bug
----
-
-If you experience a bug please report an issue to the main repository.
-
+When reporting a ticket:
 - Try to describe the problem (what were you doing, python's stack trace,...)
 - If you have write access, tag your bug accordingly (create labels **ONLY if you REALLY need it**)
 
-Wishlist
---------
 
-If you have an improvement idea report an issue to the main repository.
+Labels meanings
+---------------
 
-- Mark it as *wishlist* and/or *enhancement*
+- **bug** : regression, faulty feature, crash, bad results,...
+- **cleanup** : lisibility improvment, factorization, refactoring,...
+- **data** : everything concerning included data
+- **documentation** : fix of mainstream documentation, downstream documentation
+- **investigate** : unrepoductible bug, alternate implementation,...
+- **new feature** : new development (core, algorithm, interface,...)
+- **optimization** : fix slow code, memory optimization, decrease disk usage,...
 
-TODO
-----
+other labels
+- **wish** : request for new feature or improvment
+- **duplicate** : refers to an already existing ticket
+- **invalid** : invalid request (bug is a feature, new feature contradict specifications,...)
+- **question** : general question (how to, usage clarifications...)
+- **wontfix** : ticket not doable (slow code can't be improved, bug is not fixable,...)
 
-You can also report TODO list.
-
-- Label it as *TODO*
 
 Managing tickets
 ****************
