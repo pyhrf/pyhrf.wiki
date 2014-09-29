@@ -4,6 +4,7 @@ Working with tickets
 GitHub uses the term Issue, we are refering to tickets.
 
 When reporting a ticket:
+
 - Try to describe the problem (what were you doing, python's stack trace,...)
 - If you have write access, tag your bug accordingly (create labels **ONLY if you REALLY need it**)
 
