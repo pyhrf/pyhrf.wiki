@@ -19,6 +19,7 @@ Labels meanings
 - **investigate** : unrepoductible bug, alternate implementation,...
 - **new feature** : new development (core, algorithm, interface,...)
 - **optimization** : fix slow code, memory optimization, decrease disk usage,...
+- **packaging** : development tools (distribution integration, continuous integration, code coverage,...)
 
 other labels
 
