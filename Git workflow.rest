@@ -30,7 +30,7 @@ Normal Workflow
 +---------------------------------------------+-------------------------------------+
 | Prepare new feature                         |                                     |
 | -> describe the feature on GitHub with a    | open a new `issue on GitHub`_       |
-| ticket                                      | and label it                        |
+| ticket or assign youself to an existing one | and label it or `work on ticket`_   |
 +---------------------------------------------+-------------------------------------+
 | Start a new feature                         |                                     |
 | -> create a new descriptively-named branch  | git checkout -b new-dev             |
@@ -106,3 +106,4 @@ Misc useful commands
 
 
 .. _`issue on GitHub`: https://github.com/pyhrf/pyhrf/wiki/Tickets
+.. _`work on ticket`: https://github.com/pyhrf/pyhrf/wiki/Tickets#managing-tickets
