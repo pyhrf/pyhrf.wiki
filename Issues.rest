@@ -5,8 +5,8 @@ GitHub uses the term Issue, we are refering to tickets.
 
 When reporting a ticket:
 
-- Try to describe the problem (what were you doing, python's stack trace,...)
-- If you have write access, tag your bug accordingly (create labels **ONLY if you REALLY need it**)
+- Try to describe the problem (what were you doing, python's stack trace, what's missing,...)
+- Tag your bug accordingly (create labels **ONLY if you REALLY need it**)
 
 
 Labels meanings
@@ -31,11 +31,6 @@ other labels
 
 Managing tickets
 ****************
-
-Labeling
---------
-
-Try as much as possible to sort issues by labelling them.
 
 Working on a ticket
 -------------------
