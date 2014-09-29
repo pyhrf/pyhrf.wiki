@@ -21,6 +21,7 @@ Labels meanings
 - **optimization** : fix slow code, memory optimization, decrease disk usage,...
 
 other labels
+
 - **wish** : request for new feature or improvment
 - **duplicate** : refers to an already existing ticket
 - **invalid** : invalid request (bug is a feature, new feature contradict specifications,...)
