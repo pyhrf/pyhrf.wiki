@@ -42,5 +42,5 @@ Working on a ticket
 Closing a ticket
 ----------------
 
-- When you consider the job done you can mark it closed. If you close it `using a commit <https://help.github.com/articles/closing-issues-via-commit-messages>`_  it will be automatically linked, otherwise please `link a commit <https://help.github.com/articles/writing-on-github#references>`_ in closing comment.
+- When you consider the job done you can mark it closed. If you close it `using a commit <https://help.github.com/articles/closing-issues-via-commit-messages>`_  it will be automatically linked, otherwise please `link a commit <https://help.github.com/articles/writing-on-github#references>`_ in closing comment on GitHub.
 
