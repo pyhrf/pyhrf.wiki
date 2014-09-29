@@ -30,7 +30,7 @@ Normal Workflow
 +---------------------------------------------+-------------------------------------+
 | Prepare new feature                         |                                     |
 | -> describe the feature on GitHub with a    | open a new `issue on GitHub`_       |
-|                             ticket          | and label it                        |
+| ticket                                      | and label it                        |
 +---------------------------------------------+-------------------------------------+
 | Start a new feature                         |                                     |
 | -> create a new descriptively-named branch  | git checkout -b new-dev             |
