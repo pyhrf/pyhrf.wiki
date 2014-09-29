@@ -105,4 +105,4 @@ Misc useful commands
  
 
 
-.. _`issue on GitHub`: https://github.com/pyhrf/pyhrf/wiki/Issue
+.. _`issue on GitHub`: https://github.com/pyhrf/pyhrf/wiki/Tickets
