@@ -54,6 +54,7 @@ Normal Workflow
 | -> do a pull-request on Github             | pyhrf:master -h user:new-dev                         |
 | -> indicate that the PR `closes the        |                                                      |
 |ticket`_                                    |                                                      |
+|                                            |                                                      |
 +--------------------------------------------+------------------------------------------------------+
 | Someone else review your PR                | git cmds:                                            |
 |                                            |                                                      |
