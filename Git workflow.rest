@@ -51,7 +51,8 @@ Normal Workflow
 | repository.                                    |                                                      |
 +------------------------------------------------+------------------------------------------------------+
 | If previous command updated your master branch | git checkout new-dev;                                |
-| rebase your feature branch on master           | git rebase master                                    |
+| rebase your feature branch on master.          | git rebase master                                    |
+| Resolve conflicts if any.                      |                                                      |
 +------------------------------------------------+------------------------------------------------------+
 | When the feature is ready to publish           | git push upstream new-dev                            |
 | -> push to your fork of pyhrf on your          |                                                      |
