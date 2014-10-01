@@ -46,6 +46,13 @@ Normal Workflow
 | Loop while continueing to work                 | git add ... ; git commit -m '[#<ticket_number>] ...' |
 |                                                |                                                      |
 +------------------------------------------------+------------------------------------------------------+
+| Before pushing upstream, check that you are    | git fetch origin;                                    |
+| up to date with master branch in main          | git checkout master; git merge origin/master         |
+| repository.                                    |                                                      |
++------------------------------------------------+------------------------------------------------------+
+| If previous command updated your master branch | git checkout new-dev;                                |
+| rebase your feature branch on master           | git rebase master                                    |
++------------------------------------------------+------------------------------------------------------+
 | When the feature is ready to publish           | git push upstream new-dev                            |
 | -> push to your fork of pyhrf on your          |                                                      |
 | github                                         |                                                      |
