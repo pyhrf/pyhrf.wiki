@@ -35,4 +35,4 @@ When you encounter a conflict while merging, you can:
     #. If you configured an external tool (like meld) you can get some help from git by issuing:
            git mergetool
 
-In the last case, git will iterate between all conflicting files and ask you if you want to resolve conflict then if you did it.
+In the last case, git will iterate between all conflicting files and ask you if you want to resolve conflict and then if you succeeded.
