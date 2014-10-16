@@ -1,0 +1,17 @@
+**Disclaimer : this is a draft version of the document. Do not consider the following accurate.**
+
+
+pyhrf numbering convention
+==========================
+
+pyhrf version number respects following convention::
+
+    X.Y.Z
+
+with:
+
+- X = API. Any big changes of the core which leads to modifications of the API which can breaks external applications (e.g. graphical user interface)
+- Y = improvements. Adding new algorithms, new functionalities
+- Z = Bug fixes. Cleanup, bad results,…
+
+One exception should be the 1.0.0 version which should indicate first stable version of pyhrf.

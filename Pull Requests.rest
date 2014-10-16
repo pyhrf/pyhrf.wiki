@@ -1,0 +1,21 @@
+**Disclaimer : this is a draft version of the document. Do not consider the following accurate.**
+
+
+Make a pull request
+===================
+
+#. Before making a pull request with your feature branch, ensure to rebase this branch on the latest commit on master branch.
+#. Make your pull request and indicate on the message which ticket(s) your PR is closing or resolving if it qualifies
+#. Assign someone else to the PR (the most competent for reviewing this specific PR)
+
+Working on a PR
+===============
+
+If someone assigned you to a PR:
+
+First, check that you are qualified to review thit PR, if not, assign someone else (**not** the person who made the PR)
+
+#. Verify that the PR can be fast-forward merged
+#. Verify that travis-ci.com is reporting the PR as good
+#. Checkout the PR locally and test the code (new functionalities, possible regressions,…)
+#. If everything is OK, merge it

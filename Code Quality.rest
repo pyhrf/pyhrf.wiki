@@ -1,0 +1,148 @@
+**Disclaimer : this is a draft version of the document. Do not consider the following accurate.**
+
+..
+    Thoughts:
+
+    - use mixedCase for methods ?
+    - explain with examples how to name variables and functions (cf. source)
+    - write a script to estimate code quality (see TZ book about cheesecake)
+
+PEP8
+====
+
+Try to respect as much as possible the PEP8.
+
+If, for any reason, you can't respect all of it,
+
+You MUST respect:
+*****************
+
+#. Indentation with 4 spaces
+#. Operator must be surrounded by spaces:
+
+    .. code:: python
+
+       var = 'value'
+       this == that
+       1 + 2
+
+    possible exceptions:
+
+    - grouping priority mathematics operators:
+
+    .. code:: python
+
+      a = x*2 - 1
+      b = x*x + y*y
+      c = (a+b) * (a-b)
+
+    - equal sign ``=`` in function parameters:
+
+    .. code:: python
+
+      def function(arg='value'):
+        pass
+
+      result = function(arg='value')
+
+#. No spaces in parenthesis, brackets, or curly brackets:
+
+    .. code:: python
+
+       2 * (3 + 4)
+
+       def function(arg='value'):
+
+       {str(x): x for x in range(10)}
+
+#. No spaces before colon and comma, but after:
+
+    .. code:: python
+
+       def function(arg1='value', arg2=None):
+
+       dic = {'a': 1}
+
+You SHOULD respect:
+*******************
+
+#. Maximum of 80 characters on one line
+#. Variable, class, method, function, constant naming convention
+
+PEP257 (docstrings)
+===================
+
+Always use triple quotes:
+
+    .. code:: python
+
+        def function_with_short_docstring():
+            """Summary on one line."""
+            pass
+
+        def function_with_long_docstring():
+            """Summary followed by one empty line.
+
+            Long description of the function
+            ended by an empty line then the
+            triple quote on its own line
+
+            """
+
+Naming conventions
+==================
+
+Variables
+*********
+
+One letter in lower case for loop and indices:
+
+    .. code:: python
+
+        for x in range(10):
+            print(x)
+
+        i = get_index() + 12
+        print(my_list[i])
+
+Lower case + underscores for : modules, variables, functions and methods:
+
+    .. code:: python
+
+        a_variable = 10
+
+        def a_function():
+            return locals() or {}
+
+        class AClass:
+            def a_method_like_every_others(self):
+                return globals()
+
+Upper case + underscores for constants:
+
+    .. code:: python
+
+        MAX_SIZE = 10000000000
+
+Camel case for classes:
+
+    .. code:: python
+
+        class ThisIsAClass:
+            def method(self):
+                pass
+
+If there is an acronym:
+
+    .. code:: python
+
+        class HTMLParser:
+            def method(self):
+                pass
+
+sources (in french):
+====================
+
+`le PEP8, en résumé <http://sametmax.com/le-pep-8-en-resume>`_
+
+`Bien nommer ses variables en Python <http://sametmax.com/bien-nommer-ses-variables-en-python>`_
