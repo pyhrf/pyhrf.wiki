@@ -115,8 +115,6 @@ Misc useful commands
 
     git config --global alias.hist 'log --pretty=format:"%C(auto)%h %ar %d %s %C(bold blue)<%an>%Creset" --decorate --color --graph'
 
-then
-
    git hist
  
 
