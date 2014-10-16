@@ -109,7 +109,15 @@ Misc useful commands
 * Show a nice history log::
 
     git log --oneline --decorate --color --graph
+    git log --pretty=format:"%C(auto)%h %ar %d %s %C(bold blue)<%an>%Creset" --decorate --color --graph
 
+* You can also add an alias::
+
+    git config --global alias.hist 'log --pretty=format:"%C(auto)%h %ar %d %s %C(bold blue)<%an>%Creset" --decorate --color --graph'
+
+then
+
+   git hist
  
 
 
