@@ -68,6 +68,57 @@ You SHOULD respect:
 
 #. Maximum of 80 characters on one line
 #. Variable, class, method, function, constant naming convention
+#. Separate "root" functions and classes by two empty lines and class methods by one empty line
+#. Imports must be on several lines:
+
+    .. code:: python
+
+        import sys
+        import os
+
+
+    Obvious exception for ``from`` import statement:
+
+    .. code:: python
+
+        from os import path, walk
+
+#. Imports order and grouping:
+    #. Module imports
+    #. Module from imports
+    #. Standard libraries imports
+    #. Standard libraries from imports
+    #. External libraries imports
+    #. External libraries from imports
+    #. Project imports
+
+    .. code:: python
+
+        import os
+        import sys
+
+        from itertools import islice
+        from collections import namedtuple
+
+        import requests
+        import arrow
+
+        from requests import auth
+        from datetime.datetime import date
+
+        import scipy
+
+        from numpy import cumprod
+
+        from pyhrf import FmriData
+        from pyhrf.ndarray import xndarray
+
+#. Encoding declaration:
+
+    .. code:: python
+
+        #!/usr/bin/env python
+        # -*- coding: utf-8 -*-
 
 PEP257 (docstrings)
 ===================
@@ -92,10 +143,10 @@ Always use triple quotes:
 Naming conventions
 ==================
 
-Variables
-*********
+Indices 
+*******
 
-One letter in lower case for loop and indices:
+One letter in lower case:
 
     .. code:: python
 
@@ -105,26 +156,35 @@ One letter in lower case for loop and indices:
         i = get_index() + 12
         print(my_list[i])
 
-Lower case + underscores for : modules, variables, functions and methods:
+Modules, variables, function and methods
+****************************************
+
+Lower case + underscores for:
 
     .. code:: python
 
-        a_variable = 10
+        one_variable = 10
 
-        def a_function():
+        def one_function():
             return locals() or {}
 
-        class AClass:
+        class OneClass:
             def a_method_like_every_others(self):
                 return globals()
 
-Upper case + underscores for constants:
+Constants
+*********
+
+Upper case + underscores:
 
     .. code:: python
 
         MAX_SIZE = 10000000000
 
-Camel case for classes:
+Classes
+*******
+
+Camel case:
 
     .. code:: python
 
@@ -132,7 +192,7 @@ Camel case for classes:
             def method(self):
                 pass
 
-If there is an acronym:
+Exception if there is an acronym:
 
     .. code:: python
 
