@@ -16,15 +16,18 @@ When you want to make a pull-request, you need to rebase your development branch
     git checkout dev-branch
     git rebase master
 
-The rebase is a little different than merge in git. When you merge, git apply the commits to merge above the current commit. When you rebase, you move the point at which you branched to a new starting point (the last commit on master in this case). 
+The rebase is a little different than merge in git. When you merge, git apply the commits to merge above the current commit. When you rebase, you move the point at which you branched to a new starting point (the last commit on master in this case).
 The other difference is that rebase iterate on commits and stops merging the commit when a conflict occurs.
 
 If you encounter conflicts, git will stop the rebase and give you three choices:
-    #. Fix the conflict (that's what you want to do), then:
+    #. Fix the conflict (that's what you want to do), then::
+
            git rebase --continue
-    #. Abort the rebase, git will return you to your branch's state as it was before (but you can't make a pull-request):
+    #. Abort the rebase, git will return you to your branch's state as it was before (but you can't make a pull-request)::
+
            git rebase --abort
-    #. Skip the conflicting commit, that means that none of the changes you've made in this commit will be included (you **DO NOT** want to do that):
+    #. Skip the conflicting commit, that means that none of the changes you've made in this commit will be included (you **DO NOT** want to do that)::
+
            git rebase --skip
 
 Resovling conflicts
@@ -32,7 +35,19 @@ Resovling conflicts
 
 When you encounter a conflict while merging, you can:
     #. Resolve it manually by editing conflicting files
-    #. If you configured an external tool (like meld) you can get some help from git by issuing:
+    #. If you configured an external tool (like meld) you can get some help from git by issuing::
+
            git mergetool
 
 In the last case, git will iterate between all conflicting files and ask you if you want to resolve conflict and then if you succeeded.
+
+Configure external diff and merge tool
+**************************************
+
+To configure an external merge tool::
+
+    git config --global merge.tool meld
+
+Replace ``meld`` by your prefered tool. You can get a list of supported tool by issuing::
+
+    git mergetool --tool-help
