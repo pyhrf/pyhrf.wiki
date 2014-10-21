@@ -10,9 +10,9 @@
 PEP8
 ====
 
-Try to respect as much as possible the PEP8.
+Try to respect as much as possible the `PEP8 <http://legacy.python.org/dev/peps/pep-0008/>`_.
 
-If, for any reason, you can't respect all of it,
+If, for any reason, you can't respect all of it, at least,
 
 You MUST respect:
 *****************
@@ -67,7 +67,7 @@ You SHOULD respect:
 *******************
 
 #. Maximum of 80 characters on one line
-#. Variable, class, method, function, constant naming convention
+#. Variable, class, method, function, constant `naming convention <https://github.com/pyhrf/pyhrf/wiki/Code-Quality#naming-conventions>`_
 #. Separate "root" functions and classes by two empty lines and class methods by one empty line
 #. Imports must be on several lines:
 
@@ -120,8 +120,10 @@ You SHOULD respect:
         #!/usr/bin/env python
         # -*- coding: utf-8 -*-
 
-PEP257 (docstrings)
-===================
+#. Doctrings for every module, function, class and method
+
+`PEP257 <http://legacy.python.org/dev/peps/pep-0257/>`_ (docstrings)
+====================================================================
 
 Always use triple quotes:
 
@@ -143,7 +145,7 @@ Always use triple quotes:
 Naming conventions
 ==================
 
-Indices 
+Indices
 *******
 
 One letter in lower case:
@@ -159,7 +161,7 @@ One letter in lower case:
 Modules, variables, function and methods
 ****************************************
 
-Lower case + underscores for:
+Lower case + underscores:
 
     .. code:: python
 
@@ -200,9 +202,13 @@ Exception if there is an acronym:
             def method(self):
                 pass
 
+        class fMRIComputing:
+            def method(self):
+                pass
+
 sources (in french):
 ====================
 
-`le PEP8, en résumé <http://sametmax.com/le-pep-8-en-resume>`_
+`le PEP8, en résumé <http://sametmax.com/le-pep8-en-resume/>`_
 
-`Bien nommer ses variables en Python <http://sametmax.com/bien-nommer-ses-variables-en-python>`_
+`Bien nommer ses variables en Python <http://sametmax.com/bien-nommer-ses-variables-en-python/>`_
