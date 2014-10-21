@@ -15,7 +15,8 @@ If someone assigned you to a PR:
 
 First, check that you are qualified to review thit PR, if not, assign someone else (**not** the person who made the PR)
 
-#. Verify that the PR can be fast-forward merged
-#. Verify that travis-ci.com is reporting the PR as good
+#. Check that the PR can be fast-forward merged
+#. Check that travis-ci.com is reporting the PR as good
+#. Check that coveralls.io does not report a lower coverage
 #. Checkout the PR locally and test the code (new functionalities, possible regressions,…)
 #. If everything is OK, merge it
