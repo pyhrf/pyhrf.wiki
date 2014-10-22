@@ -7,6 +7,35 @@
     - explain with examples how to name variables and functions (cf. source)
     - write a script to estimate code quality (see TZ book about cheesecake)
 
+Imports
+=======
+
+You should **never** use the wildcard ``*`` import:
+
+    .. code:: python
+
+        from pyhrf import *
+
+because this import all functions that you imported in your module.
+You can do it if you defined the ``__all__`` variable in your module:
+
+    .. code:: python
+
+        #!/usr/bin/env python
+        # -*- coding: utf-8 -*-
+
+        """My marveleous python module"""
+
+        __all__ = ['my_super_function', 'MyGeniousClass']
+
+In that case, when you do:
+
+    .. code:: python
+    
+        from my_module import *
+
+It will only import ``my_super_function`` and ``MyGeniousClass`` into your namespace.
+
 PEP8
 ====
 
