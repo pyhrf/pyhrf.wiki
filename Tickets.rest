@@ -26,7 +26,7 @@ other labels
 - **wish** : request for new feature or improvment
 - **duplicate** : refers to an already existing ticket
 - **invalid** : invalid request (bug is a feature, new feature contradict specifications,...)
-- **question** : general question (how to, usage clarifications...)
+- **question** : general question (how to, usage clarifications...) or bug open to discussion
 - **wontfix** : ticket not doable (slow code can't be improved, bug is not fixable,...)
 
 
