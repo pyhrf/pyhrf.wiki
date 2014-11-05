@@ -15,3 +15,5 @@ with:
 - Z = Bug fixes. Cleanup, bad results,…
 
 One exception should be the 1.0.0 version which should indicate first stable version of pyhrf.
+
+Question: Changing dependency versions should be X or Y? (IMHO it should be Y)
