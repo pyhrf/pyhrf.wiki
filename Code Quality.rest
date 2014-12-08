@@ -10,6 +10,9 @@
 Imports
 =======
 
+__all__ imports
+***************
+
 You should **never** use the wildcard ``*`` import:
 
     .. code:: python
@@ -35,6 +38,22 @@ In that case, when you do:
         from my_module import *
 
 It will only import ``my_super_function`` and ``MyGeniousClass`` into your namespace.
+
+Relative imports
+****************
+
+You should not use relative imports:
+
+    .. code:: python
+
+        from core import get_data_file_name
+
+instead use absolute imports:
+
+    .. code:: python
+
+        from pyhrf.core import get_data_file_name
+
 
 PEP8
 ====
