@@ -34,7 +34,7 @@ You can do it if you defined the ``__all__`` variable in your module:
 In that case, when you do:
 
     .. code:: python
-    
+
         from my_module import *
 
 It will only import ``my_super_function`` and ``MyGeniousClass`` into your namespace.
@@ -58,7 +58,7 @@ instead use absolute imports:
 PEP8
 ====
 
-Try to respect as much as possible the `PEP8 <http://legacy.python.org/dev/peps/pep-0008/>`_.
+Try to respect as much as possible the `PEP8`_.
 
 If, for any reason, you can't respect all of it, at least,
 
@@ -170,8 +170,8 @@ You SHOULD respect:
 
 #. Doctrings for every module, function, class and method
 
-`PEP257 <http://legacy.python.org/dev/peps/pep-0257/>`_ (docstrings)
-====================================================================
+`PEP257`_ (docstrings)
+======================
 
 Always use triple quotes:
 
@@ -254,9 +254,23 @@ Exception if there is an acronym:
             def method(self):
                 pass
 
-sources (in french):
-====================
+sources :
+=========
+
+Official (in english):
+**********************
+
+`PEP8`_
+
+`PEP257`_
+
+Adapted from (in french):
+*************************
 
 `le PEP8, en résumé <http://sametmax.com/le-pep8-en-resume/>`_
 
 `Bien nommer ses variables en Python <http://sametmax.com/bien-nommer-ses-variables-en-python/>`_
+
+
+.. _PEP8: https://www.python.org/dev/peps/pep-0008/
+.. _PEP257: https://www.python.org/dev/peps/pep-0257/
