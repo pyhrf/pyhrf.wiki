@@ -173,7 +173,7 @@ You SHOULD respect:
 `PEP257`_ (docstrings)
 ======================
 
-Always use triple quotes:
+Always use triple quotes (of double quote characters):
 
     .. code:: python
 
@@ -189,6 +189,11 @@ Always use triple quotes:
             triple quote on its own line
 
             """
+            pass
+
+        class MyClass(object):
+            """Same convention."""
+            pass
 
 Naming conventions
 ==================
