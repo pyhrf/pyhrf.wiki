@@ -7,6 +7,24 @@
     - explain with examples how to name variables and functions (cf. source)
     - write a script to estimate code quality (see TZ book about cheesecake)
 
+Code Checking
+=============
+
+You can use pylint to check the quality of your code (the included pylintrc file is automatically used if you execute the command from the python/pyhrf folder):
+
+    .. code:: sh
+
+        pylint __init__.py
+
+or check all the package:
+
+    .. code:: bash
+    
+        pylint pyhrf
+
+You can also configure your editor (vim, emacs, spyder, sublimetext,…) to automatically check your code while writing/editing it.
+TODO: explain how
+
 Imports
 =======
 
