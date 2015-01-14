@@ -11,8 +11,8 @@ pyhrf version number try to respect the `SemVer`_ convention::
 with:
 
 - MAJOR = API. Any big changes of the core which leads to modifications of the API which can breaks external applications (e.g. graphical user interface)
-- Y = improvements. Adding new algorithms, new functionalities which are backwards-compatible
-- Z = Bug fixes. Cleanup, bad results,… (backwards-compatible)
+- MINOR = improvements. Adding new algorithms, new functionalities which are backwards-compatible
+- PATCH = Bug fixes. Cleanup, bad results,… (backwards-compatible)
 
 One exception should be the 1.0.0 version which should indicate first stable version of pyhrf.
 
