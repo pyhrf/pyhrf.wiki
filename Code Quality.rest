@@ -127,6 +127,20 @@ You MUST respect:
 
        dic = {'a': 1}
 
+#. Use double quote for stings and docstrings. (Exception if you need a double quote in your string):
+
+   .. code:: python
+   
+       my_string = "This is my string"
+       my_other_string = 'I need a "double quote" in my string'
+
+#. Try to use the new format method from string object:
+
+   .. code:: python
+   
+       >>> print "Hello {0}".format("World")
+       Hello World
+
 You SHOULD respect:
 *******************
 
@@ -189,27 +203,10 @@ You SHOULD respect:
 `PEP257`_ (docstrings)
 ======================
 
-Always use triple quotes (of double quote characters):
+We use the Numpy style docstrings [#]_
 
-    .. code:: python
-
-        def function_with_short_docstring():
-            """Summary on one line."""
-            pass
-
-        def function_with_long_docstring():
-            """Summary followed by one empty line.
-
-            Long description of the function
-            ended by an empty line then the
-            triple quote on its own line
-
-            """
-            pass
-
-        class MyClass(object):
-            """Same convention."""
-            pass
+    .. include:: example_numpy.py
+        :code: python
 
 Naming conventions
 ==================
@@ -295,3 +292,4 @@ Adapted from (in french):
 
 .. _PEP8: https://www.python.org/dev/peps/pep-0008/
 .. _PEP257: https://www.python.org/dev/peps/pep-0257/
+.. [#] See `example <http://sphinx-doc.org/latest/ext/example_numpy.html>`_
