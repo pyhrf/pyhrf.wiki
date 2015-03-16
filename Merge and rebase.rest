@@ -9,7 +9,8 @@ If you encounter conflicts, git will stop the merge. You need to resolve conflic
 Using rebase
 ************
 
-When you want to make a pull-request, you need to rebase your development branch to up-to-date master:
+When you want to make a pull-request, you need to rebase your development branch to up-to-date master::
+
     git fetch origin
     git checkout master
     git merge origin/master

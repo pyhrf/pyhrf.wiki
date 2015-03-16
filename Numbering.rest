@@ -1,5 +1,9 @@
 **Disclaimer : this is a draft version of the document. Do not consider the following accurate.**
 
+.. 
+    Thoughts
+
+    - Changing dependencies version should be MAJOR OR MINOR change? (IMHO it should be MINOR in most of the case - if it's still backward-compatible)
 
 pyhrf numbering convention
 ==========================
@@ -19,7 +23,5 @@ One exception should be the 1.0.0 version which should indicate first stable ver
 If you need to identify a pre-release or identify the commit append it to the version number: e.g. 1.2.3-beta+git.a2c4f67
 
 For further info check the Semantic Versioning Specification (`SemVer`_)
-
-Question: Changing dependency versions should be X or Y? (IMHO it should be Y)
 
 .. _SemVer: http://semver.org

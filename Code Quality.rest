@@ -3,9 +3,7 @@
 ..
     Thoughts:
 
-    - use mixedCase for methods ?
     - explain with examples how to name variables and functions (cf. source)
-    - write a script to estimate code quality (see TZ book about cheesecake)
 
 Code Checking
 =============

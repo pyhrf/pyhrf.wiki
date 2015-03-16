@@ -41,7 +41,7 @@ Normal Workflow
 +------------------------------------------------+------------------------------------------------------+
 | When a sub-stuff seems completed               |                                                      |
 | -> commit locally                              |                                                      |
-|                                                |git commit -m '[#<ticket_number>] my stuff started'   |
+|                                                | git commit -m '[#<ticket_number>] my stuff started'  |
 +------------------------------------------------+------------------------------------------------------+
 | Loop while continueing to work                 | git add ... ; git commit -m '[#<ticket_number>] ...' |
 |                                                |                                                      |
