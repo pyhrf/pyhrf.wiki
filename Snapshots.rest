@@ -1,0 +1,15 @@
+**Disclaimer : this file is just a copy of scripts that were on the repository and are just backups. TODO: explain their use.**
+
+``snap_default.sh`` file
+
+.. code:: bash
+
+    #!/bin/bash
+    cp MANIFEST.default MANIFEST.in && python setup.py sdist
+
+``snap_default_tag_date.sh`` file
+
+.. code:: bash
+
+    #!/bin/bash
+    cp MANIFEST.default MANIFEST.in && python setup.py egg_info --tag-date sdist
