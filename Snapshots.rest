@@ -1,4 +1,4 @@
-**Disclaimer : this file is just a copy of scripts that were on the repository and are just backups. TODO: explain their use.**
+**Warning : this file is just a copy of scripts that were on the repository and are just backups. TODO: explain their use.**
 
 ``snap_default.sh`` file
 
