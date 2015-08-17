@@ -203,7 +203,7 @@ You SHOULD respect:
 `PEP257`_ (docstrings)
 ======================
 
-We use the Numpy style docstrings [#]_
+We use the Numpy style docstrings [1]_
 
     .. code:: python
     
@@ -564,4 +564,4 @@ Adapted from (in french):
 
 .. _PEP8: https://www.python.org/dev/peps/pep-0008/
 .. _PEP257: https://www.python.org/dev/peps/pep-0257/
-.. [#] See `example <http://sphinx-doc.org/latest/ext/example_numpy.html>`_
+.. [1] See `example <http://sphinx-doc.org/latest/ext/example_numpy.html>`_
