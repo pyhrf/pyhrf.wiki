@@ -1,12 +1,6 @@
 Configuration
 *************
 
-Hub
----
-Install hub (allow to do pull request directly on github from the command line), see README.md `on this page <https://github.com/github/hub>`_
-
-Note: it's safer not to alias hub as git
-
 Remotes
 -------
 Configure remote repos::
